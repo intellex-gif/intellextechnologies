@@ -233,3 +233,12 @@ form.panel{background:var(--soft);border:1px solid var(--line);border-radius:14p
 }
 @media (max-width:640px){.svc-item{grid-template-columns:1fr}.svc-cols{grid-template-columns:1fr}.svc-ic{width:56px;height:56px}}
 @media (prefers-reduced-motion:reduce){.js [data-reveal]{opacity:1!important;transform:none!important}.marquee .track{animation:none}.step::before{transform:none!important}}
+
+/* SEO heading-order + footer socials (visual parity with previous h3/h4) */
+h2.h3-size{font-size:21px;letter-spacing:-.015em;line-height:1.2}
+.shift h2.h3-size{margin-bottom:20px}
+.step h2.h3-size{margin-bottom:10px}
+.list h2.list-title{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.025em;transition:color .15s}
+.list a:hover h2.list-title,.list article:hover h2.list-title{color:var(--blue)}
+.footer h2.f-head{margin:0 0 14px;font:600 15px/1 var(--text);letter-spacing:0}
+.footer .social-links{display:flex;gap:18px;margin-top:16px}
